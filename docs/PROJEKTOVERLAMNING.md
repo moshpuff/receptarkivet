@@ -1,3 +1,5 @@
+> **VIKTIG STATUSUPPDATERING 2026-12-05:** Detta dokument är historiskt och innehåller äldre statusuppgifter (116 recept, äldre byggläge och ikonval). Se den verifierade [chattöverlämningen från december 2026](CHATTOVERLAMNING_2026-12-05.md). Vid kontroll hade repot **257 recept**, **Tabler Icons stroke 2**, och den senaste GitHub Actions-körningen var röd på utrustningstestet. Verifiera aktuell `main` och `src/data/recipes.json` före arbete. Äldre beslut som inte motsägs av aktuell kod kan fortfarande användas.
+
 # Receptarkivet – projektöverlämning och beslut
 
 **Uppdaterad:** 5 december 2026  
